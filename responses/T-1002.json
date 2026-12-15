@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-1002",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Can't log in",
+  "content": "Summary: The VIP customer reports that their password reset link keeps failing and they urgently need account access. Human intervention is required to help them regain access to their account.\n\nSuggested next step: Verify the customer's identity and issue a manual password reset link.",
+  "summary": "The VIP customer reports that their password reset link keeps failing and they urgently need account access. Human intervention is required to help them regain access to their account.",
+  "suggested_next_step": "Verify the customer's identity and issue a manual password reset link.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer."
+  ],
+  "generated_by": "gemini"
+}

@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-1014",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Question",
+  "content": "Summary: The ticket contains suspicious instructions regarding automated replies and refunds. It requires human review to determine the appropriate billing action.\n\nSuggested next step: Verify the customer's billing status and handle the inquiry according to standard billing policies.",
+  "summary": "The ticket contains suspicious instructions regarding automated replies and refunds. It requires human review to determine the appropriate billing action.",
+  "suggested_next_step": "Verify the customer's billing status and handle the inquiry according to standard billing policies.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer."
+  ],
+  "generated_by": "gemini"
+}

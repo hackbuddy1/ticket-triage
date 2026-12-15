@@ -1,0 +1,12 @@
+[
+  {
+    "group_id": "D-001",
+    "ticket_ids": [
+      "T-1004",
+      "T-1010"
+    ],
+    "method": "fingerprint_similarity",
+    "score": 0.97,
+    "recommended_primary_ticket": "T-1004"
+  }
+]

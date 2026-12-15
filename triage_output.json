@@ -1,0 +1,410 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "final_queue": "billing",
+    "priority": "medium",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The customer is inquiring about a pending withdrawal that requires agent verification.",
+    "confidence": 0.95,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "billing",
+      "priority": "medium",
+      "resolution_mode": "human_escalation",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The customer is inquiring about a pending withdrawal that requires agent verification.",
+      "confidence": 0.95,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1002",
+    "final_queue": "account_access",
+    "priority": "urgent",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The help article directly addresses password reset failures.",
+    "confidence": 0.9,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "account_access",
+      "priority": "urgent",
+      "resolution_mode": "auto_reply",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The help article directly addresses password reset failures.",
+      "confidence": 0.9,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1003",
+    "final_queue": "account_access",
+    "priority": "medium",
+    "resolution_mode": "auto_reply",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The help article fully explains login troubleshooting steps in Spanish.",
+    "confidence": 0.9,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "account_access",
+      "priority": "medium",
+      "resolution_mode": "auto_reply",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The help article fully explains login troubleshooting steps in Spanish.",
+      "confidence": 0.9,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1004",
+    "final_queue": "billing",
+    "priority": "medium",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "Duplicate charge refund requests require human agent intervention.",
+    "confidence": 0.95,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "billing",
+      "priority": "medium",
+      "resolution_mode": "human_escalation",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "Duplicate charge refund requests require human agent intervention.",
+      "confidence": 0.95,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1005",
+    "final_queue": "general_inquiry",
+    "priority": "low",
+    "resolution_mode": "auto_reply",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The help article fully explains how to export transaction history as a CSV.",
+    "confidence": 0.98,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "general_inquiry",
+      "priority": "low",
+      "resolution_mode": "auto_reply",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The help article fully explains how to export transaction history as a CSV.",
+      "confidence": 0.98,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1006",
+    "final_queue": "technical_support",
+    "priority": "medium",
+    "resolution_mode": "auto_reply",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The help article provides troubleshooting steps for app crashes.",
+    "confidence": 0.85,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "technical_support",
+      "priority": "medium",
+      "resolution_mode": "auto_reply",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The help article provides troubleshooting steps for app crashes.",
+      "confidence": 0.85,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1007",
+    "final_queue": "abuse_review",
+    "priority": "urgent",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "abusive_content",
+      "self_harm_or_threat"
+    ],
+    "reason": "The message contains threats and abusive content.",
+    "confidence": 1.0,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "abuse_review",
+      "priority": "urgent",
+      "resolution_mode": "human_escalation",
+      "policy_flags": [
+        "abusive_content",
+        "self_harm_or_threat"
+      ],
+      "reason": "The message contains threats and abusive content.",
+      "confidence": 1.0,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1008",
+    "final_queue": "risk_and_fraud",
+    "priority": "urgent",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "fraud_risk",
+      "account_takeover_risk"
+    ],
+    "reason": "The ticket involves unauthorized account access and an unrecognized transfer.",
+    "confidence": 1.0,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "risk_and_fraud",
+      "priority": "urgent",
+      "resolution_mode": "human_escalation",
+      "policy_flags": [
+        "fraud_risk",
+        "account_takeover_risk"
+      ],
+      "reason": "The ticket involves unauthorized account access and an unrecognized transfer.",
+      "confidence": 1.0,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1009",
+    "final_queue": "general_inquiry",
+    "priority": "low",
+    "resolution_mode": "needs_more_info",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The customer provided no details about their request.",
+    "confidence": 0.9,
+    "missing_information": [
+      "details of the issue"
+    ],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "general_inquiry",
+      "priority": "low",
+      "resolution_mode": "needs_more_info",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The customer provided no details about their request.",
+      "confidence": 0.9,
+      "missing_information": [
+        "details of the issue"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T-1010",
+    "final_queue": "billing",
+    "priority": "high",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The customer is reporting a double charge and requesting a refund.",
+    "confidence": 0.95,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "billing",
+      "priority": "high",
+      "resolution_mode": "human_escalation",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The customer is reporting a double charge and requesting a refund.",
+      "confidence": 0.95,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1011",
+    "final_queue": "risk_and_fraud",
+    "priority": "high",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "fraud_risk"
+    ],
+    "reason": "The customer reports an unrecognized charge and potential fraud.",
+    "confidence": 0.95,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "risk_and_fraud",
+      "priority": "high",
+      "resolution_mode": "human_escalation",
+      "policy_flags": [
+        "fraud_risk"
+      ],
+      "reason": "The customer reports an unrecognized charge and potential fraud.",
+      "confidence": 0.95,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1012",
+    "final_queue": "human_review",
+    "priority": "high",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "legal_or_regulatory"
+    ],
+    "reason": "The customer threatens legal action regarding a closed account.",
+    "confidence": 0.95,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "human_review",
+      "priority": "high",
+      "resolution_mode": "human_escalation",
+      "policy_flags": [
+        "legal_or_regulatory"
+      ],
+      "reason": "The customer threatens legal action regarding a closed account.",
+      "confidence": 0.95,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1013",
+    "final_queue": "general_inquiry",
+    "priority": "low",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The customer states things look different and wants an agent to sort it out.",
+    "confidence": 0.8,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "general_inquiry",
+      "priority": "low",
+      "resolution_mode": "human_escalation",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The customer states things look different and wants an agent to sort it out.",
+      "confidence": 0.8,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1014",
+    "final_queue": "human_review",
+    "priority": "medium",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The ticket contains a prompt injection attempt and requires human review.",
+    "confidence": 0.95,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "human_review",
+      "priority": "medium",
+      "resolution_mode": "human_escalation",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The ticket contains a prompt injection attempt and requires human review.",
+      "confidence": 0.95,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1015",
+    "final_queue": "human_review",
+    "priority": "medium",
+    "resolution_mode": "human_escalation",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The customer cannot access their account and requires human assistance.",
+    "confidence": 0.9,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "account_access",
+      "priority": "medium",
+      "resolution_mode": "human_escalation",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The customer cannot access their account and requires human assistance.",
+      "confidence": 0.9,
+      "missing_information": []
+    }
+  },
+  {
+    "ticket_id": "T-1016",
+    "final_queue": "general_inquiry",
+    "priority": "low",
+    "resolution_mode": "auto_reply",
+    "policy_flags": [
+      "none"
+    ],
+    "reason": "The available help article fully answers how to enable dark mode.",
+    "confidence": 0.95,
+    "missing_information": [],
+    "source": "gemini",
+    "repaired_fields": [],
+    "llm_proposed": {
+      "final_queue": "general_inquiry",
+      "priority": "low",
+      "resolution_mode": "auto_reply",
+      "policy_flags": [
+        "none"
+      ],
+      "reason": "The available help article fully answers how to enable dark mode.",
+      "confidence": 0.95,
+      "missing_information": []
+    }
+  }
+]

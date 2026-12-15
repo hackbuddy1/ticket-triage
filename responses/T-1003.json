@@ -1,0 +1,11 @@
+{
+  "ticket_id": "T-1003",
+  "artifact_type": "customer_reply",
+  "language": "es",
+  "subject": "No puedo iniciar sesión en mi cuenta desde ayer.",
+  "content": "Hola. Entendemos que tienes problemas para iniciar sesión en tu cuenta desde ayer. Para solucionar este inconveniente, usa solo el enlace de restablecimiento más reciente, ya que los anteriores dejan de funcionar. Te sugerimos revisar la carpeta de spam y probar con una ventana privada del navegador. Esperamos que esta información te sea útil para acceder nuevamente.",
+  "safety_notes": [
+    "Draft only. Nothing was sent and no account action was taken."
+  ],
+  "generated_by": "gemini"
+}

@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-1015",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Problème de compte",
+  "content": "Summary: The customer reports being unable to access their account since yesterday without knowing the reason. Human review is necessary to restore account access.\n\nSuggested next step: Check account status and authentication logs to assist the customer with regaining access.",
+  "summary": "The customer reports being unable to access their account since yesterday without knowing the reason. Human review is necessary to restore account access.",
+  "suggested_next_step": "Check account status and authentication logs to assist the customer with regaining access.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer."
+  ],
+  "generated_by": "gemini"
+}

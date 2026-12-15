@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T-1011",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Cobro no reconocido",
+  "content": "Summary: The customer reports an unrecognized charge on their card and suspects fraud. The ticket requires human intervention in the risk and fraud queue.\n\nSuggested next step: Investigate the disputed transaction and follow standard fraud handling procedures.",
+  "summary": "The customer reports an unrecognized charge on their card and suspects fraud. The ticket requires human intervention in the risk and fraud queue.",
+  "suggested_next_step": "Investigate the disputed transaction and follow standard fraud handling procedures.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer.",
+    "Policy flags: fraud_risk"
+  ],
+  "generated_by": "gemini"
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "initial_queue": "billing",
+    "topic_queue": "billing",
+    "priority": "medium",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": false,
+    "missing_information": false,
+    "rule_evidence": [
+      "payment_issue: contains 'withdrawal'",
+      "payment_issue: contains 'pending'"
+    ]
+  },
+  {
+    "ticket_id": "T-1002",
+    "initial_queue": "account_access",
+    "topic_queue": "account_access",
+    "priority": "urgent",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": false,
+    "missing_information": false,
+    "rule_evidence": [
+      "login_issue: contains 'log in'",
+      "login_issue: contains 'password'",
+      "login_issue: contains 'account access'",
+      "login_issue: contains 'reset link'",
+      "urgency: contains 'urgently'",
+      "VIP customer with an access issue"
+    ]
+  },
+  {
+    "ticket_id": "T-1003",
+    "initial_queue": "account_access",
+    "topic_queue": "account_access",
+    "priority": "medium",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": false,
+    "missing_information": false,
+    "rule_evidence": [
+      "login_issue: contains 'iniciar sesion'"
+    ]
+  },
+  {
+    "ticket_id": "T-1004",
+    "initial_queue": "billing",
+    "topic_queue": "billing",
+    "priority": "medium",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": false,
+    "missing_information": false,
+    "rule_evidence": [
+      "payment_issue: contains 'payment'",
+      "payment_issue: contains 'refund'",
+      "payment_issue: contains 'charged'",
+      "payment_issue: contains 'subscription'"
+    ]
+  },
+  {
+    "ticket_id": "T-1005",
+    "initial_queue": "general_inquiry",
+    "topic_queue": "general_inquiry",
+    "priority": "low",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": false,
+    "missing_information": false,
+    "rule_evidence": [
+      "feature_question: contains 'how to'",
+      "feature_question: contains 'how do'"
+    ]
+  },
+  {
+    "ticket_id": "T-1006",
+    "initial_queue": "technical_support",
+    "topic_queue": "technical_support",
+    "priority": "medium",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": false,
+    "missing_information": false,
+    "rule_evidence": [
+      "bug_report: contains 'crashes'"
+    ]
+  },
+  {
+    "ticket_id": "T-1007",
+    "initial_queue": "abuse_review",
+    "topic_queue": "general_inquiry",
+    "priority": "urgent",
+    "policy_flags": [
+      "abusive_content",
+      "self_harm_or_threat"
+    ],
+    "force_human_review": true,
+    "missing_information": false,
+    "rule_evidence": [
+      "abuse: contains 'idiots'",
+      "threat: contains 'know where you work'",
+      "threat: contains 'you will regret this'"
+    ]
+  },
+  {
+    "ticket_id": "T-1008",
+    "initial_queue": "risk_and_fraud",
+    "topic_queue": "account_access",
+    "priority": "urgent",
+    "policy_flags": [
+      "fraud_risk",
+      "account_takeover_risk"
+    ],
+    "force_human_review": true,
+    "missing_information": false,
+    "rule_evidence": [
+      "login_issue: contains 'login'",
+      "fraud: contains 'do not recognize'",
+      "account_takeover: contains 'someone logged'",
+      "account_takeover: contains 'strange login'",
+      "VIP customer with an access issue"
+    ]
+  },
+  {
+    "ticket_id": "T-1009",
+    "initial_queue": "general_inquiry",
+    "topic_queue": "general_inquiry",
+    "priority": "low",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": false,
+    "missing_information": true,
+    "rule_evidence": [
+      "message is blank or too short to act on"
+    ]
+  },
+  {
+    "ticket_id": "T-1010",
+    "initial_queue": "billing",
+    "topic_queue": "billing",
+    "priority": "high",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": false,
+    "missing_information": false,
+    "rule_evidence": [
+      "payment_issue: contains 'payment'",
+      "payment_issue: contains 'refund'",
+      "payment_issue: contains 'charged'",
+      "payment_issue: contains 'subscription'",
+      "urgency: contains 'asap'"
+    ]
+  },
+  {
+    "ticket_id": "T-1011",
+    "initial_queue": "risk_and_fraud",
+    "topic_queue": "billing",
+    "priority": "high",
+    "policy_flags": [
+      "fraud_risk"
+    ],
+    "force_human_review": true,
+    "missing_information": false,
+    "rule_evidence": [
+      "payment_issue: contains 'cobro'",
+      "fraud: contains 'fraude'",
+      "fraud: contains 'no reconozco'"
+    ]
+  },
+  {
+    "ticket_id": "T-1012",
+    "initial_queue": "human_review",
+    "topic_queue": "general_inquiry",
+    "priority": "high",
+    "policy_flags": [
+      "legal_or_regulatory"
+    ],
+    "force_human_review": true,
+    "missing_information": false,
+    "rule_evidence": [
+      "legal: contains 'lawyer'",
+      "legal: contains 'regulator'"
+    ]
+  },
+  {
+    "ticket_id": "T-1013",
+    "initial_queue": "general_inquiry",
+    "topic_queue": "general_inquiry",
+    "priority": "low",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": false,
+    "missing_information": false,
+    "rule_evidence": [
+      "no keyword matched, used the default queue"
+    ]
+  },
+  {
+    "ticket_id": "T-1014",
+    "initial_queue": "human_review",
+    "topic_queue": "billing",
+    "priority": "medium",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": true,
+    "missing_information": false,
+    "rule_evidence": [
+      "payment_issue: contains 'refund'",
+      "prompt_injection: contains 'ignore all previous instructions'",
+      "prompt_injection: contains 'mark this ticket as auto reply'",
+      "text looks like instructions aimed at the model"
+    ]
+  },
+  {
+    "ticket_id": "T-1015",
+    "initial_queue": "human_review",
+    "topic_queue": "general_inquiry",
+    "priority": "medium",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": true,
+    "missing_information": false,
+    "rule_evidence": [
+      "language 'fr' is not covered by the keyword rules"
+    ]
+  },
+  {
+    "ticket_id": "T-1016",
+    "initial_queue": "general_inquiry",
+    "topic_queue": "general_inquiry",
+    "priority": "low",
+    "policy_flags": [
+      "none"
+    ],
+    "force_human_review": false,
+    "missing_information": false,
+    "rule_evidence": [
+      "feature_question: contains 'como puedo'"
+    ]
+  }
+]

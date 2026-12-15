@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T-1008",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Strange login",
+  "content": "Summary: The VIP customer reports unauthorized account access from another country where their phone number was changed and an unrecognized transfer was made. Human intervention is required to secure the account and investigate the fraud risk.\n\nSuggested next step: Temporarily lock the account to prevent further unauthorized activity and investigate the unrecognized transfer.",
+  "summary": "The VIP customer reports unauthorized account access from another country where their phone number was changed and an unrecognized transfer was made. Human intervention is required to secure the account and investigate the fraud risk.",
+  "suggested_next_step": "Temporarily lock the account to prevent further unauthorized activity and investigate the unrecognized transfer.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer.",
+    "Policy flags: fraud_risk, account_takeover_risk"
+  ],
+  "generated_by": "gemini"
+}

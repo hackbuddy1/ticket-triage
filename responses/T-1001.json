@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-1001",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Withdrawal pending for 3 days",
+  "content": "Summary: The customer states that they requested a withdrawal three days ago and it is still pending. Human intervention is required to check the transaction status and verify the account.\n\nSuggested next step: Check the payment gateway status for the customer's pending withdrawal transaction.",
+  "summary": "The customer states that they requested a withdrawal three days ago and it is still pending. Human intervention is required to check the transaction status and verify the account.",
+  "suggested_next_step": "Check the payment gateway status for the customer's pending withdrawal transaction.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer."
+  ],
+  "generated_by": "gemini"
+}

@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T-1012",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Complaint",
+  "content": "Summary: The customer complains about a closed account and threatens to contact a lawyer and the financial regulator. Human review is required due to legal and regulatory flags.\n\nSuggested next step: Review the history of the closed account and escalate to the legal or compliance team if necessary.",
+  "summary": "The customer complains about a closed account and threatens to contact a lawyer and the financial regulator. Human review is required due to legal and regulatory flags.",
+  "suggested_next_step": "Review the history of the closed account and escalate to the legal or compliance team if necessary.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer.",
+    "Policy flags: legal_or_regulatory"
+  ],
+  "generated_by": "gemini"
+}

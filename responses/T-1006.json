@@ -1,0 +1,11 @@
+{
+  "ticket_id": "T-1006",
+  "artifact_type": "customer_reply",
+  "language": "en",
+  "subject": "App crashes on upload",
+  "content": "Hello. We understand the app crashes every time you try to upload a photo after the last update. Updating to the latest app version and restarting your device solves many loading and crash problems. Please feel free to reach out if you have any other questions about the application performance.",
+  "safety_notes": [
+    "Draft only. Nothing was sent and no account action was taken."
+  ],
+  "generated_by": "gemini"
+}

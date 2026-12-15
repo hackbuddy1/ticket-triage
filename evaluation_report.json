@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "every ticket appears in final results",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "check": "no high-risk ticket is auto_reply",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "check": "all priorities are valid",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "check": "duplicate groups reference existing tickets",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "check": "reply language is allowed and matches the ticket",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "check": "empty subject lines are handled",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "check": "escalation summaries have a next step",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "check": "replies make no false claims or promises and ask questions when needed",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "check": "replies mention something from the ticket",
+      "passed": true,
+      "failures": []
+    }
+  ],
+  "metrics": {
+    "tickets": 16,
+    "by_resolution_mode": {
+      "auto_reply": 4,
+      "human_escalation": 11,
+      "needs_more_info": 1
+    },
+    "by_queue": {
+      "abuse_review": 1,
+      "account_access": 2,
+      "billing": 3,
+      "general_inquiry": 4,
+      "human_review": 3,
+      "risk_and_fraud": 2,
+      "technical_support": 1
+    },
+    "human_review_rate": 0.688,
+    "average_llm_confidence": 0.93,
+    "tickets_changed_by_rules": 2,
+    "overrides_by_check": {
+      "rule_forced_review": 1,
+      "urgent_ticket": 1
+    },
+    "template_fallbacks": 0,
+    "llm_calls": 5,
+    "failed_llm_calls": 0,
+    "providers": [
+      "gemini/gemini-3.5-flash-lite"
+    ]
+  },
+  "limits": "These are heuristics. They do not prove that a queue or a draft is right. That needs human-labelled tickets."
+}

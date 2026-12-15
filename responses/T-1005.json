@@ -1,0 +1,11 @@
+{
+  "ticket_id": "T-1005",
+  "artifact_type": "customer_reply",
+  "language": "en",
+  "subject": "How to export my history",
+  "content": "Hello. We understand you would like to know how to export your transaction history as a CSV file. Transaction history can be exported as a CSV file directly from the History page by using the Export button. Please let us know if you need any additional guidance regarding your account history.",
+  "safety_notes": [
+    "Draft only. Nothing was sent and no account action was taken."
+  ],
+  "generated_by": "gemini"
+}

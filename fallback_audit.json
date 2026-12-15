@@ -1,0 +1,18 @@
+[
+  {
+    "ticket_id": "T-1002",
+    "check": "urgent_ticket",
+    "field": "resolution_mode",
+    "before": "auto_reply",
+    "after": "human_escalation",
+    "reason": "urgent tickets are always read by a human"
+  },
+  {
+    "ticket_id": "T-1015",
+    "check": "rule_forced_review",
+    "field": "final_queue",
+    "before": "account_access",
+    "after": "human_review",
+    "reason": "the rules require a human"
+  }
+]

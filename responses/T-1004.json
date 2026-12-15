@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-1004",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Charged twice",
+  "content": "Summary: The customer claims they were charged twice for their subscription this month and requests a refund for the extra payment. A human agent needs to review the billing history and process the refund.\n\nSuggested next step: Review the customer's billing history to verify the duplicate charge and process a refund.",
+  "summary": "The customer claims they were charged twice for their subscription this month and requests a refund for the extra payment. A human agent needs to review the billing history and process the refund.",
+  "suggested_next_step": "Review the customer's billing history to verify the duplicate charge and process a refund.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer."
+  ],
+  "generated_by": "gemini"
+}

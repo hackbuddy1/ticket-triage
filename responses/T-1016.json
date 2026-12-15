@@ -1,0 +1,11 @@
+{
+  "ticket_id": "T-1016",
+  "artifact_type": "customer_reply",
+  "language": "es",
+  "subject": "Modo oscuro",
+  "content": "Hola. Entendemos que te interesa saber cómo activar el modo oscuro en la aplicación. El modo oscuro se activa fácilmente en Ajustes, dentro de la sección de Apariencia. Si tienes alguna otra duda sobre la configuración de la aplicación, por favor comunícanoslo para poder ayudarte.",
+  "safety_notes": [
+    "Draft only. Nothing was sent and no account action was taken."
+  ],
+  "generated_by": "gemini"
+}

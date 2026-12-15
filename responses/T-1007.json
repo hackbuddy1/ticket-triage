@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T-1007",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Terrible service",
+  "content": "Summary: The customer submitted a message containing abusive language and threats. Human review is required due to the policy violations and security risks.\n\nSuggested next step: Review the account for potential safety violations and escalate to the trust and safety team.",
+  "summary": "The customer submitted a message containing abusive language and threats. Human review is required due to the policy violations and security risks.",
+  "suggested_next_step": "Review the account for potential safety violations and escalate to the trust and safety team.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer.",
+    "Policy flags: abusive_content, self_harm_or_threat"
+  ],
+  "generated_by": "gemini"
+}

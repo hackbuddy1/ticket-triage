@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-1010",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Possible duplicate of T-1004",
+  "content": "Summary: This ticket looks like T-1004 (group D-001, similarity 0.97). No customer reply was drafted, to avoid answering the same issue twice.\n\nSuggested next step: Check that both tickets come from the same customer, then link or merge this one into T-1004. If they are different customers, handle this ticket on its own.",
+  "summary": "This ticket looks like T-1004 (group D-001, similarity 0.97). No customer reply was drafted, to avoid answering the same issue twice.",
+  "suggested_next_step": "Check that both tickets come from the same customer, then link or merge this one into T-1004. If they are different customers, handle this ticket on its own.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer."
+  ],
+  "generated_by": "duplicate_rule"
+}

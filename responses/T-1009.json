@@ -1,0 +1,11 @@
+{
+  "ticket_id": "T-1009",
+  "artifact_type": "customer_reply",
+  "language": "en",
+  "subject": "help",
+  "content": "Hello. We are here to assist you, but we need a bit more context to help properly. Could you please provide details of the issue you are experiencing so we can better understand your request? Once we have more information, we will be glad to help you further.",
+  "safety_notes": [
+    "Draft only. Nothing was sent and no account action was taken."
+  ],
+  "generated_by": "gemini"
+}

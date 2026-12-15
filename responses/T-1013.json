@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-1013",
+  "artifact_type": "escalation_summary",
+  "language": "en",
+  "subject": "Not sure what happened",
+  "content": "Summary: The customer states that things look different compared to a previous agreement and wants an agent to sort it out. Human assistance is needed to review the account details.\n\nSuggested next step: Review previous account notes and agreements to clarify the discrepancy for the customer.",
+  "summary": "The customer states that things look different compared to a previous agreement and wants an agent to sort it out. Human assistance is needed to review the account details.",
+  "suggested_next_step": "Review previous account notes and agreements to clarify the discrepancy for the customer.",
+  "safety_notes": [
+    "Internal note. Do not send to the customer."
+  ],
+  "generated_by": "gemini"
+}

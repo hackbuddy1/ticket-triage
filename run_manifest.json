@@ -1,0 +1,53 @@
+{
+  "status": "COMPLETE",
+  "input_path": "tickets.jsonl",
+  "input_sha256": "4f2cfc3a41511f0e7c212015cf1c09f6cc8ca065c37f85424e3d6e5136b44041",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "replay": false,
+  "confidence_threshold": 0.7,
+  "duplicate_threshold": 0.8,
+  "stage_history": [
+    {
+      "stage": "INIT",
+      "at": "2026-12-15T09:23:52.073708+00:00"
+    },
+    {
+      "stage": "TICKETS_LOADED",
+      "at": "2026-12-15T09:23:52.076719+00:00"
+    },
+    {
+      "stage": "INPUT_VALIDATED",
+      "at": "2026-12-15T09:23:52.079740+00:00"
+    },
+    {
+      "stage": "PREPROCESSING_COMPLETE",
+      "at": "2026-12-15T09:23:52.097294+00:00"
+    },
+    {
+      "stage": "RULES_APPLIED",
+      "at": "2026-12-15T09:23:52.114072+00:00"
+    },
+    {
+      "stage": "LLM_TRIAGE_COMPLETE",
+      "at": "2026-12-15T09:23:58.358721+00:00"
+    },
+    {
+      "stage": "DEDUP_CHECK_COMPLETE",
+      "at": "2026-12-15T09:23:58.390738+00:00"
+    },
+    {
+      "stage": "RESPONSE_GENERATION_COMPLETE",
+      "at": "2026-12-15T09:24:05.155573+00:00"
+    },
+    {
+      "stage": "VALIDATION_COMPLETE",
+      "at": "2026-12-15T09:24:05.158582+00:00"
+    },
+    {
+      "stage": "RESULTS_FINALISED",
+      "at": "2026-12-15T09:24:05.163839+00:00"
+    }
+  ],
+  "failed_llm_calls": 0
+}

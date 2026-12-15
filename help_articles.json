@@ -1,0 +1,26 @@
+[
+  {
+    "id": "KB-ACCESS-RESET",
+    "keywords": ["password", "reset link", "cant log in", "log in", "login", "contrasena", "iniciar sesion"],
+    "en": "Use only the most recent password reset link, because older links stop working. Check the spam folder, and try a private browser window.",
+    "es": "Usa solo el enlace de restablecimiento más reciente, porque los anteriores dejan de funcionar. Revisa la carpeta de spam y prueba con una ventana privada del navegador."
+  },
+  {
+    "id": "KB-EXPORT-DATA",
+    "keywords": ["export", "csv", "download my", "transaction history", "exportar", "descargar"],
+    "en": "Transaction history can be exported as a CSV file from the History page, using the Export button.",
+    "es": "El historial de transacciones se puede exportar como archivo CSV desde la página Historial, con el botón Exportar."
+  },
+  {
+    "id": "KB-DARK-MODE",
+    "keywords": ["dark mode", "dark theme", "modo oscuro"],
+    "en": "Dark mode can be turned on under Settings, then Appearance.",
+    "es": "El modo oscuro se activa en Ajustes, dentro de Apariencia."
+  },
+  {
+    "id": "KB-APP-TROUBLESHOOT",
+    "keywords": ["crash", "crashes", "crashing", "freezes", "blank screen", "not loading", "no carga", "se cierra"],
+    "en": "Updating to the latest app version and restarting the device solves many loading and crash problems.",
+    "es": "Actualizar la aplicación a la última versión y reiniciar el dispositivo resuelve muchos problemas de carga y cierres."
+  }
+]
